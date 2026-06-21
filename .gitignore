@@ -1,0 +1,29 @@
+# OS files
+.DS_Store
+
+# Editor state
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# STM32CubeMX local metadata
+.mxproject
+
+# CMake and local build output
+build/
+cmake-build-*/
+CMakeUserPresets.json
+compile_commands.json
+
+# Firmware/toolchain artifacts
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.list
+*.o
+*.obj
+*.d
+*.su
